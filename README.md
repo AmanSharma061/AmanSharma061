@@ -1,54 +1,19 @@
-## 👋 Hello, World!
+# Hi, I’m Aman Sharma
 
-Welcome to my GitHub profile! I'm Aman S, a FullStack Web Developer currently pursuing a Bachelors of Technology at IIIT Bhubaneswar. I'm passionate about creating meaningful and innovative web applications.
+I’m an AI engineer with a full-stack development background. I work with large language models and write about retrieval-augmented generation (RAG) and agent workflows with LangGraph.
 
+## What I’m building
 
-### 🚀 About Me
+**KhetBook** is a digital farm notebook for recording daily crop sales and expenses. I’m building it for my family to replace our paper ledger with a simple interface that works on phones and desktops.
 
-- 🌍 I'm currently pursuing my B.Tech at IIIT Bhubaneswar.
-- 💼 Aspiring FullStack Web Developer.
-- 🌱 I’m constantly learning and exploring new technologies in the web development space.
-- 😄 Pronouns: He/Him
+## Technologies
 
-### 🔧 Technologies & Tools
+- **AI and backend** — Python, LangGraph, FastAPI, PostgreSQL, Node.js, and REST APIs
+- **Frontend** — JavaScript, React, Next.js, and Tailwind CSS
+- **Development** — Git, Docker, and CI/CD
 
-Here are some technologies and tools I enjoy working with:
+## Connect
 
-- **Frontend:** HTML, CSS, JavaScript, React, Next.js , Tailwind css , Shad cn 
-- **Backend:** Node.js, Express, MongoDB , RESTful APIs
-- **DevOps:** Docker CI/CD  
-- **Tools:** Git, VS Code
+[LinkedIn](https://www.linkedin.com/in/amansharma061/) · [Portfolio](https://amansportfolio.vercel.app/projects) · [X](https://twitter.com/AmanSharma061)
 
-
-### 🌱 What I'm Working On
-
-I'm currently focused on:
-
-- 🚀 Building an App for Home Services.
-- 🌐 Exploring serverless architecture for scalable applications.
-- 🌱 Creating  projects that align with my interests.
-
-### 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amansharma061/)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-blue?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/AmanSharma061)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=portfolio&logoColor=white)](https://amansportfolio.vercel.app/projects)
-
-### 🎨
-
-
-
-### 🤝 Open to Collaboration
-
-I'm always open to collaborating on exciting projects or discussing innovative ideas. Feel free to reach out!
-
-### 📊 GitHub Stats
-
-![Aman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmanSharma061&show_icons=true&count_private=true&hide=contribs,prs&)
-
-### 🎉 Fun Facts
-
-- I love to experiment with new coding languages in my free time.
-- My favorite coding snack is a cup of Tea 🍵
-
-Thanks for stopping by! 😊
+I’m open to collaborating on AI applications and full-stack projects.
